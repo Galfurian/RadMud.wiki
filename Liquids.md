@@ -1,7 +1,6 @@
 # Liquids
------------
+
 ## List of Liquids
---------------------
  1.  Water.
  2.  Wine.
  3.  Beer.
