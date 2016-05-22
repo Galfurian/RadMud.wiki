@@ -1,9 +1,9 @@
 # **ToDo**
-----------
-## **Client** Side
- * Basic graphics display.
- * Compliant with compression algorithm.
-## **Server** Side
+
+### **Client** Side
+ * Implement a compression algorithm which is compliant with the one on server side.
+
+### **Server** Side
  * Implement a 3D Field of View algorithm.
  * Implement Map's Enlightenment:
     * Decrease field of view based on illumination.
@@ -15,8 +15,12 @@
  * Client Session Management:
     * Check connection with Client.
     * Safely check Client Version.
+ * Implement combat mechanics.
+ * Implement the following commands:
+    * **Follow** : Follow a given character.
+    * **Repair** : Repair a damaged object.
 
-## **Old** ToDos
+## **Done**
  * Objects actions.
  * Lua Scripting for Behaviours.
  * Mob Behaviour.
@@ -41,14 +45,6 @@
  * Pets.
  * Balancing the game.
  * Building ingame interface.
- * Implement the following commands:
-    * **Follow**.
-    * **Kill**.
-    * **Repair**.
-    * **Build**.
-    * **Modify**.
-    * **Attach**.
-    * **Detach**.
 
 ----
 Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).
