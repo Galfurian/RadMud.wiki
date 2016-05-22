@@ -1,23 +1,4 @@
 # Model
--------
-
-```
-CREATE TABLE `Model` (
-	`vnum`			INTEGER PRIMARY KEY AUTOINCREMENT,
-	`name`			TEXT,
-	`keys`			TEXT,
-	`description`	TEXT,
-	`slot`			INTEGER,
-	`flag`			INTEGER DEFAULT '0',
-	`weight`		INTEGER,
-	`price`			INTEGER,
-	`condition`		INTEGER DEFAULT '100',
-	`decay`			INTEGER DEFAULT '1',
-	`material`		INTEGER DEFAULT '0',
-	`type`			INTEGER,
-	`function`		TEXT
-);
-```
 
 ### vnum
 Indicates the virtual number of the model.
