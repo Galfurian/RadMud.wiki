@@ -28,4 +28,4 @@ CREATE TABLE `Mobile` (
 ```
 
 ----
-Back to [Home](https://bitbucket.org/Shalander/radmud/wiki/Home).
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).

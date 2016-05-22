@@ -31,4 +31,4 @@ The Damage Absorption determine how much the incoming damage is reduced.
 The Allowed Anatomies determine which race is allowed to use the armor.
 
 ----
-Back to [Home](https://bitbucket.org/Shalander/radmud/wiki/Home).
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).

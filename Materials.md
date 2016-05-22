@@ -192,4 +192,4 @@ There are 10 classes of materials:
 	(501 , 'Charcoal'	 ,10,    15 ,        1 ,        10 );
 
 ----
-Back to [Home](https://bitbucket.org/Shalander/radmud/wiki/Home).
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).

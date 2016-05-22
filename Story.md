@@ -1,4 +1,5 @@
-Players against NPCs.
+Story
+-----
 
-Some NPCs have a simple behavior therefore are willingly to help players.
-Others have more complex programmation, they are rebels and want to be free of players: no more killing.
+----
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).

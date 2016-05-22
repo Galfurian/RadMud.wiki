@@ -91,4 +91,4 @@ Here is the list of implemented commands.
 ```
 
 ----
-Back to [Home](https://bitbucket.org/Shalander/radmud/wiki/Home).
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).

@@ -230,4 +230,4 @@ The material of which is composed the object.
 #### Currency
 
 ----
-Back to [Home](https://bitbucket.org/Shalander/radmud/wiki/Home).
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).

@@ -55,3 +55,6 @@ There is no cut, fracture, abrasion, concussion, disembowelment, dismemberment, 
  Medic     |   X     X         
 -------------------------------
 ```
+
+----
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).

@@ -19,3 +19,6 @@ It is composed by a 3D grid and every element of the grid can be a room or an em
 
 ## Room
 A room is the minimum spatial element inside the mud and if we think about a Mud as a chess table, a room is a single tile of that table.
+
+----
+Back to [Home](https://github.com/Galfurian/RadMud/wiki/Home).
