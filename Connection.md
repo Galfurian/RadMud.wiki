@@ -1,4 +1,3 @@
-# Connection
 I've implemented inside the mud a class called Formatter. Such class provides the commands used to format the text shown as output to the players.
 Depending on the configuration of this class, the output will be compatible with telnet clients or with an ad-hoc client.
 
