@@ -1,4 +1,3 @@
-# Compiling
 This page provides all the information in order to compile the Mud.
 
 ## Libraries
