@@ -1,9 +1,4 @@
-# **ToDo**
-
-### **Client** Side
- * Implement a compression algorithm which is compliant with the one on server side.
-
-### **Server** Side
+# ToDo
  * Implement a 3D Field of View algorithm.
  * Implement Map's Enlightenment:
     * Decrease field of view based on illumination.
