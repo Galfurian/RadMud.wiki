@@ -1,10 +1,8 @@
 # Change Log
-----------
 All notable changes to this project will be documented in this file. This project adheres to [Semantic Versioning](http://semver.org/).
 
 
 ## Old ChangeLog
-----------
 The changelog under this section does not follows the semantic versioning.
 ### Version 17 (14/09/2015)
  * **UPGRADE** [**Items**]
