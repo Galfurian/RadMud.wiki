@@ -1,9 +1,7 @@
 # Compiling
-------------
 This page provides all the information in order to compile the Mud.
 
 ## Libraries
-------------
 In order to compile the mud the following libraries need to be installed:
  * **pthread** (For npc non-blocking behaviour).
  * **sqlite3** (For offline data storage).
@@ -11,7 +9,6 @@ In order to compile the mud the following libraries need to be installed:
  * **zlib** (For compressed communication).
 
 ## Compiling - Unix
-------------
 The standard procedure:
  1. Create a build directory, it helps you keep everything cleaner
  2. Move into it.
@@ -29,11 +26,9 @@ make
 ```
 
 ## Compiling - Windows
-------------
 I'm developing the mud both on Unix and Windows machines. Under windows I'm using cygwin. All the libraries which the mud requires are provided by cygwin. **The procedure is the same.**
 
 ## Execution
-------------
 After compiling the mud, just execute the bin
 ```
 ./RadMud
