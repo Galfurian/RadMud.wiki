@@ -1,4 +1,3 @@
-# ToDo
  * Implement a 3D Field of View algorithm.
  * Implement Map's Enlightenment:
     * Decrease field of view based on illumination.
@@ -15,7 +14,7 @@
     * **Follow** : Follow a given character.
     * **Repair** : Repair a damaged object.
 
-## **Done**
+## Done
  * Objects actions.
  * Lua Scripting for Behaviours.
  * Mob Behaviour.
