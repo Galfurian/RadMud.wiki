@@ -2,7 +2,6 @@ This page provides all the information in order to compile the Mud.
 
 ## Libraries
 In order to compile the mud the following libraries need to be installed:
- * **pthread** (For npc non-blocking behaviour).
  * **sqlite3** (For offline data storage).
  * **lua** (For npc behaviour).
  * **zlib** (For compressed communication).
