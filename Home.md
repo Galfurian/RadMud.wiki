@@ -1,6 +1,3 @@
-## Table of contents
-  1. [Compiling](https://github.com/Galfurian/RadMud/wiki/Compiling)
-  2. [Connection](https://github.com/Galfurian/RadMud/wiki/Connection)
-  3. [Changelog](https://github.com/Galfurian/RadMud/wiki/Changelog)
-  4. [ToDo](https://github.com/Galfurian/RadMud/wiki/Todo)
-  5. [Commands](https://github.com/Galfurian/RadMud/wiki/Commands)
+Welcome to RadMud, a post nuclear Multi User Dungeon (MUD) written in C++.
+
+This wiki provides the means for developers who want to use or edit the Mud.
