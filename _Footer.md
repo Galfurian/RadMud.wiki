@@ -1,1 +1,1 @@
-RadMud [Home](https://github.com/Galfurian/RadMud/wiki)
+[Home](https://github.com/Galfurian/RadMud/wiki) | About | Project | Setup | Copyright © 2016 Enrico Fraccaroli
